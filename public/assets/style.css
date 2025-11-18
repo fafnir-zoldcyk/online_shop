@@ -1,0 +1,20 @@
+.bg-shop-main
+{
+    background-color:rgb(53, 56, 66) ;
+
+}
+.bg-shop-secondary
+{
+
+    background-color:rgb(175, 182, 202);
+}
+.text-shop-main
+{
+    color:rgb(57, 106, 240);
+}
+.me {
+    margin-right: 100%;
+}
+.ms {
+    margin-left: 100%;
+}
